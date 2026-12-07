@@ -1,6 +1,6 @@
 # Instrumentation Score Website
 
-> Web interface for the Instrumentation Score specification - available at [score.olly.garden](https://score.olly.garden)
+> Web interface for the Instrumentation Score specification - available at [instrumentation-score.com](https://instrumentation-score.com)
 
 This repository contains the **website and web application** for the Instrumentation Score project. For the **actual specification, rules, and detailed documentation**, please visit the main specification repository: **[instrumentation-score/spec](https://github.com/instrumentation-score/spec)**.
 
@@ -39,10 +39,10 @@ This website provides an overview of the Instrumentation Score specification.
 
 ```sh
 # Clone this repository
-git clone <YOUR_GIT_URL>
+git clone https://github.com/instrumentation-score/instrumentation-score.com.git
 
 # Navigate to project directory
-cd score.olly.garden
+cd instrumentation-score.com
 
 # Install dependencies
 bun install
@@ -94,7 +94,7 @@ This website is built with:
 
 ## 🚀 Deployment
 
-This website is deployed at **[score.olly.garden](https://score.olly.garden)** using **Netlify**.
+This website is deployed at **[instrumentation-score.com](https://instrumentation-score.com)** using **Netlify**.
 
 To deploy updates:
 
@@ -130,6 +130,6 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](https:
 ---
 
 **🔗 Links:**
-- **Website**: [score.olly.garden](https://score.olly.garden)
+- **Website**: [instrumentation-score.com](https://instrumentation-score.com)
 - **Specification**: [github.com/instrumentation-score/spec](https://github.com/instrumentation-score/spec)
 - **Community**: [CNCF Slack #instrumentation-score](https://cloud-native.slack.com/archives/C090FEG5R0F)
