@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.1.0",
   "description": "Official website for the Instrumentation Score specification - a standardized metric for assessing OpenTelemetry instrumentation quality",
-  "homepage": "https://score.olly.garden",
+  "homepage": "https://instrumentation-score.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/instrumentation-score/score.olly.garden"
+    "url": "https://github.com/instrumentation-score/instrumentation-score.com"
   },
   "keywords": ["opentelemetry", "instrumentation", "observability", "scoring", "otlp"],
   "type": "module",
